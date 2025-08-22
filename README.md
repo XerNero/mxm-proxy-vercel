@@ -33,3 +33,4 @@ Environment variable yang harus diset:
   `/api/lyrics?title=Shape%20of%20You&artist=Ed%20Sheeran`
 - LRC (dengan fallback):
   `/api/lyrics?title=Shape%20of%20You&artist=Ed%20Sheeran&format=lrc`
+"# mxm-proxy-vercel" 
